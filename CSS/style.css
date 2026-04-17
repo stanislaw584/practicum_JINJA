@@ -1,0 +1,60 @@
+body {
+    font-family: Times New Roman, serif;
+    font-size: 14px;
+    background: white;
+    color: black;
+}
+
+.menu {
+    padding: 10px;
+    background: #eeeeee;
+    border: 1px solid gray;
+}
+
+.menu-link {
+    margin-right: 10px;
+    padding: 5px 8px;
+    color: blue;
+    text-decoration: none;
+}
+
+.menu-link:hover {
+    text-decoration: underline;
+}
+
+.menu-link.active {
+    color: white;
+    background: #cc6666;
+}
+
+article {
+    padding: 10px;
+}
+
+.program-title {
+    margin-top: 0;
+    font-size: 24px;
+}
+
+.data-table {
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid black;
+    padding: 4px;
+    text-align: left;
+}
+
+.data-table th {
+    background: #dddddd;
+}
+
+footer {
+    margin-top: 10px;
+    padding: 10px;
+    border-top: 1px solid gray;
+    font-size: 14px;
+}

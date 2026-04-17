@@ -1,0 +1,16 @@
+{% extends "main_templ.html" %}
+{% from "macros.html" import show_table %}
+
+{% block title %}
+{{ prog }} - Статистика
+{% endblock %}
+
+{% block nav %}
+<a class="menu-link" href="rate.html">Успеваемость</a>
+<a class="menu-link active" href="statistics.html">Статистика</a>
+{% endblock %}
+
+{% block content %}
+<h2 class="program-title">Образовательная программа {{ prog }}</h2>
+{{ show_table(headers, rows) }}
+{% endblock %}

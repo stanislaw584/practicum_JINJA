@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  {% block head %}
+    <link rel="stylesheet" href="../css/style.css">
+      <title>
+        {% block title %}
+        {% endblock %}
+      </title>
+   {% endblock %}
+</head>
+<body>
+  <header>
+    <div class="menu">
+	  {% block nav %}
+	  {% endblock %}	
+	</div>  
+  </header>
+  <article>
+    {% block content %}
+    {% endblock %}
+  </article>
+  <footer>
+    {% block footer %}
+        &copy; Copyright 2026, выполнил ученик Удовенко С.Р.
+    {% endblock %}
+  </footer>
+</body>
+</html>
